@@ -1,0 +1,27 @@
+[package]
+name = "resp3-stream"
+version = "0.1.0"
+edition = "2021"
+description = "Incremental RESP3 stream parser with bounded parser memory and frame recovery"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "resp3_stream"
+path = "src/lib.rs"
+
+[[bin]]
+name = "resp3-bench"
+path = "src/bin/bench.rs"
+
+[[bin]]
+name = "resp3-memcheck"
+path = "src/bin/memcheck.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"
+
+[profile.test]
+opt-level = 1

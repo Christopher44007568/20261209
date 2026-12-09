@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stable-cluster-identity"
+version = "1.0.0"
+description = "Identity-preserving online clustering for continuously arriving vectors"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["stable_clusters"]
+

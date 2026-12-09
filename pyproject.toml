@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ensemble-consistency"
+version = "1.0.0"
+description = "Deterministic, version-safe multi-member probability aggregation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Ensemble Consistency"}]
+dependencies = []
+
+[project.scripts]
+ensemble-consistency = "ensemble_consistency.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ensemble_consistency*"]

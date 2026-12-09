@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mptrainer"
+version = "0.1.0"
+description = "Mixed-precision training with gradient accumulation, truncation handling and exact resume"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "numpy"]
+
+[tool.setuptools]
+packages = ["mptrainer"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

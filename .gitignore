@@ -1,0 +1,8 @@
+target/
+__pycache__/
+*.pyc
+rollsum/_lib/*.so
+rust_rollsum/target/
+build/
+dist/
+*.egg-info/

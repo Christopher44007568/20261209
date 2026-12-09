@@ -1,0 +1,4 @@
+include README.md
+include rust_rollsum/Cargo.toml
+include rust_rollsum/Cargo.lock
+recursive-include rust_rollsum/src *.rs

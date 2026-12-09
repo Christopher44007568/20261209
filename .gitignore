@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+.deterministic_resampling/
+

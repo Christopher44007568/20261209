@@ -1,0 +1,8 @@
+[package]
+name = "jsonstream"
+version = "0.1.0"
+edition = "2024"
+description = "Incremental (streaming) JSON parser producing SAX-style events"
+license = "MIT"
+
+[dependencies]

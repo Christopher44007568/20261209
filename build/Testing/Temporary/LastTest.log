@@ -1,0 +1,21 @@
+Start testing: Dec 09 14:27 CST
+----------------------------------------------------------
+1/1 Testing: blocked_bloom_filter_test
+1/1 Test: blocked_bloom_filter_test
+Command: "/home/hj/userfeedback2/uid5-0040/build/blocked_bloom_filter_test"
+Directory: /home/hj/userfeedback2/uid5-0040/build
+"blocked_bloom_filter_test" start time: Dec 09 14:27 CST
+Output:
+----------------------------------------------------------
+observed FPR: 0.008038
+full-load observed FPR: 0.008064
+all tests passed
+<end of output>
+Test time =   0.12 sec
+----------------------------------------------------------
+Test Passed.
+"blocked_bloom_filter_test" end time: Dec 09 14:27 CST
+"blocked_bloom_filter_test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 09 14:27 CST

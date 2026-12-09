@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "layoutconv"
+version = "1.0.0"
+description = "Fast exact C++ NCHW <-> NHWC four-dimensional tensor layout conversion for Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "layoutconv" }]
+keywords = ["tensor", "nchw", "nhwc", "layout", "transpose", "ctypes", "cpp"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+numpy = ["numpy>=1.20"]
+test = ["numpy>=1.20", "pytest>=7"]
+
+[tool.setuptools]
+packages = ["layoutconv"]
+
+[tool.setuptools.package-data]
+layoutconv = ["py.typed", "_lib/liblayoutconv.so", "_lib/liblayoutconv.dylib", "_lib/layoutconv.dll"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

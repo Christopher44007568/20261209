@@ -1,0 +1,2 @@
+# No third-party dependencies: the component runs on the Python standard
+# library only (tested with CPython 3.14; works with 3.10+).

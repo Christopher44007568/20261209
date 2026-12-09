@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snapmerge"
+version = "1.0.0"
+description = "Deterministic, version-safe merge of distributed training parameter snapshots"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "snapmerge"}]
+dependencies = []
+
+[project.scripts]
+snapmerge = "snapmerge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["snapmerge*"]

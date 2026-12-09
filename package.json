@@ -1,0 +1,12 @@
+{
+  "name": "json-patch-stream",
+  "version": "0.1.0",
+  "description": "Streaming JSON Patch (RFC 6902) applier: accepts chunked patch input, never exposes a half-patched document, and matches whole-buffer application semantics.",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test 'test/*.test.js'",
+    "bench": "node bench/benchmark.js"
+  },
+  "license": "MIT"
+}

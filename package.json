@@ -1,0 +1,20 @@
+{
+  "name": "jsonrpc-batch-correlator",
+  "version": "1.0.0",
+  "description": "Interleaved JSON-RPC batch request/response correlator with exactly-once settlement",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node --expose-gc bench/bench.js",
+    "example": "node examples/interleaved.mjs",
+    "check": "for file in src/*.js bench/*.js examples/*.mjs; do node --check \"$file\" || exit 1; done"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+[package]
+name = "rust_indexio"
+version = "0.1.0"
+edition = "2021"
+description = "Batched index gather/scatter with stable duplicate merging (C ABI for Python)"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "rust_indexio"
+crate-type = ["cdylib", "rlib", "staticlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

@@ -1,0 +1,11 @@
+# Rust build artifacts
+rust_indexio/target/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor / OS
+*.swp
+.DS_Store

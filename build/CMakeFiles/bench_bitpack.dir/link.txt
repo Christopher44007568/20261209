@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/bench_bitpack.dir/link.d CMakeFiles/bench_bitpack.dir/bench/bench_bitpack.cpp.o -o bench_bitpack  libbitpack.a

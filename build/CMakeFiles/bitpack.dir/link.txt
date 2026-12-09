@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbitpack.a CMakeFiles/bitpack.dir/src/bitpack.cpp.o
+/usr/bin/ranlib libbitpack.a

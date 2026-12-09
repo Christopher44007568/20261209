@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "crates/yaml-stream-core",
+    "crates/yaml-stream",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+rust-version = "1.85"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+

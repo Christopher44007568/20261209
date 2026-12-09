@@ -1,0 +1,15 @@
+[package]
+name = "yaml-stream"
+version = "0.1.0"
+description = "Stable multi-document YAML stream API"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+yaml-stream-core = { path = "../yaml-stream-core" }
+
+[[bin]]
+name = "yaml-stream-bench"
+path = "src/bin/bench.rs"
+

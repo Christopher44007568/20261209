@@ -1,0 +1,12 @@
+[package]
+name = "yaml-stream-core"
+version = "0.1.0"
+description = "Bounded multi-document YAML stream parsing core"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rayon = "1.10"
+saphyr = { version = "0.4.1", default-features = false }
+

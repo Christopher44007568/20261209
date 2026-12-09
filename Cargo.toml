@@ -1,0 +1,21 @@
+[package]
+name = "neighbor-distance-summary"
+version = "0.1.0"
+edition = "2021"
+description = "Affine-order-preserving compact nearest-neighbor distance summary"
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "neighbor_distance_summary"
+path = "src/lib.rs"
+
+[[bin]]
+name = "acceptance"
+path = "src/bin/acceptance.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "unwind"

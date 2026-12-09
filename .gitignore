@@ -1,0 +1,3 @@
+/rust/target/
+/.venv/
+__pycache__/

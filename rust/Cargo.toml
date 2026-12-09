@@ -1,0 +1,13 @@
+[package]
+name = "spmv"
+version = "0.1.0"
+edition = "2021"
+description = "CSR sparse matrix-vector multiplication kernel with a C ABI for Python"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

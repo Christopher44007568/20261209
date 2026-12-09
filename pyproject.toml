@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scale-control"
+version = "1.0.0"
+description = "Deterministic distributed scale control for low-precision training"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "uid5-0082" }]
+dependencies = []
+
+[project.scripts]
+scale-control-verify = "scale_control.__main__:main"
+
+[tool.setuptools]
+packages = ["scale_control"]

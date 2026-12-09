@@ -1,0 +1,156 @@
+{
+  "speed": {
+    "mode": "distributed",
+    "num_rows": 2048,
+    "vocab_size": 50257,
+    "world_size": 4,
+    "threads_per_rank": 2,
+    "rank0": {
+      "rank": 0,
+      "shard_width": 12565,
+      "fused": {
+        "fwd": 0.16485504806041718,
+        "bwd": 0.19679223001003265,
+        "total": 0.3615131080150604
+      },
+      "unfused": {
+        "fwd": 0.5474810004234314,
+        "bwd": 0.38509461283683777,
+        "total": 0.9284716844558716
+      },
+      "speedup_total": 2.56829327587533
+    },
+    "all_ranks": [
+      {
+        "rank": 0,
+        "shard_width": 12565,
+        "fused": {
+          "fwd": 0.16485504806041718,
+          "bwd": 0.19679223001003265,
+          "total": 0.3615131080150604
+        },
+        "unfused": {
+          "fwd": 0.5474810004234314,
+          "bwd": 0.38509461283683777,
+          "total": 0.9284716844558716
+        },
+        "speedup_total": 2.56829327587533
+      },
+      {
+        "rank": 1,
+        "shard_width": 12564,
+        "fused": {
+          "fwd": 0.16289153695106506,
+          "bwd": 0.1983340084552765,
+          "total": 0.36013680696487427
+        },
+        "unfused": {
+          "fwd": 0.5491582155227661,
+          "bwd": 0.3894588053226471,
+          "total": 0.923851490020752
+        },
+        "speedup_total": 2.565279283188789
+      },
+      {
+        "rank": 2,
+        "shard_width": 12564,
+        "fused": {
+          "fwd": 0.16063292324543,
+          "bwd": 0.19548369944095612,
+          "total": 0.3585674464702606
+        },
+        "unfused": {
+          "fwd": 0.5480469465255737,
+          "bwd": 0.3846140503883362,
+          "total": 0.9221625328063965
+        },
+        "speedup_total": 2.5717965807665144
+      },
+      {
+        "rank": 3,
+        "shard_width": 12564,
+        "fused": {
+          "fwd": 0.16155320405960083,
+          "bwd": 0.1957889050245285,
+          "total": 0.3567066788673401
+        },
+        "unfused": {
+          "fwd": 0.537113606929779,
+          "bwd": 0.3875504732131958,
+          "total": 0.9264485836029053
+        },
+        "speedup_total": 2.5972280265249905
+      }
+    ],
+    "fused": {
+      "fwd": 0.16485504806041718,
+      "bwd": 0.19679223001003265,
+      "total": 0.3615131080150604
+    },
+    "unfused": {
+      "fwd": 0.5474810004234314,
+      "bwd": 0.38509461283683777,
+      "total": 0.9284716844558716
+    },
+    "speedup_total": 2.56829327587533,
+    "speedup_fwd": 3.320984142522508,
+    "speedup_bwd": 1.9568588293206763
+  },
+  "memory": {
+    "mode": "memory",
+    "num_rows": 2048,
+    "vocab_size": 50257,
+    "world_size": 4,
+    "fused_peak_rss_mb": 572.58984375,
+    "unfused_peak_rss_mb": 963.98046875,
+    "rss_ratio_fused_over_unfused": 0.5939849014705465,
+    "per_rank": {
+      "fused": [
+        {
+          "rank": 0,
+          "impl": "fused",
+          "peak_rss_kb": 586332
+        },
+        {
+          "rank": 1,
+          "impl": "fused",
+          "peak_rss_kb": 586164
+        },
+        {
+          "rank": 2,
+          "impl": "fused",
+          "peak_rss_kb": 586064
+        },
+        {
+          "rank": 3,
+          "impl": "fused",
+          "peak_rss_kb": 586268
+        }
+      ],
+      "unfused": [
+        {
+          "rank": 0,
+          "impl": "unfused",
+          "peak_rss_kb": 986260
+        },
+        {
+          "rank": 1,
+          "impl": "unfused",
+          "peak_rss_kb": 986512
+        },
+        {
+          "rank": 2,
+          "impl": "unfused",
+          "peak_rss_kb": 987084
+        },
+        {
+          "rank": 3,
+          "impl": "unfused",
+          "peak_rss_kb": 987116
+        }
+      ]
+    }
+  },
+  "speed_target": 1.8,
+  "memory_limit": 1.1
+}

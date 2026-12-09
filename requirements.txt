@@ -1,0 +1,11 @@
+# Runtime / verification dependencies.
+#
+# The implementation is pure PyTorch (CPU or CUDA).  On a CPU-only machine
+# install the CPU wheel instead of the default CUDA-bundled wheel:
+#
+#   python3 -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   python3 -m pip install -r requirements.txt
+
+torch>=2.1
+numpy>=1.24
+pytest>=8.0

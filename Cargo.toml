@@ -1,0 +1,17 @@
+[package]
+name = "ordered-message-buffer"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "ordered_message_buffer"
+path = "src/lib.rs"
+
+[[bench]]
+name = "reorder_bench"
+path = "benches/reorder_bench.rs"
+harness = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

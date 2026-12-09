@@ -1,0 +1,21 @@
+[package]
+name = "randctl"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic, worker-count- and order-independent RNG control for dropout and augmentation"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3
+
+[[bin]]
+name = "bench"
+path = "src/bin/bench.rs"
+
+[[bin]]
+name = "randctl"
+path = "src/bin/randctl.rs"

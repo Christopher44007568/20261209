@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "online-stats"
+version = "0.1.0"
+description = "Scaled, mergeable online statistics for extreme and long-running streams"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Online Statistics Contributors"}]
+dependencies = []
+
+[tool.setuptools]
+packages = ["online_stats"]
+

@@ -1,0 +1,13 @@
+# Build artifacts
+src/*.so
+src/*.o
+build/
+build_asan/
+*.so
+*.o
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+dist/
+.venv/

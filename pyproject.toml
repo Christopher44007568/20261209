@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastresize"
+version = "1.0.0"
+description = "C++ bilinear image resize with a Python batch API (deterministic coordinates, bounded memory)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "psutil"]
+
+[tool.setuptools]
+packages = ["fastresize"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

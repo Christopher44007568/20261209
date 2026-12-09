@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fastlex"
+version = "0.1.0"
+description = "High-throughput JSON lexer with a zero-copy Python batch API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{name = "fastlex contributors"}]
+keywords = ["json", "lexer", "tokenizer", "cpp", "unicode"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: C++",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing",
+]
+
+[tool.setuptools]
+packages = ["fastlex"]
+
+[tool.setuptools.package-data]
+fastlex = ["libfastlex.so", "py.typed"]

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ckptool"
+version = "0.1.0"
+description = "Sharded training checkpoints with cross-worker restore and verified integrity"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+torch = ["torch"]
+test = ["pytest", "torch"]
+
+[project.scripts]
+ckptool = "ckptool.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["ckptool*"]

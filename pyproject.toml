@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shardclip"
+version = "0.1.0"
+description = "Exact cross-shard gradient clipping with scalar-only communication"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+shardclip-acceptance = "shardclip.benchmark:main"
+
+[tool.setuptools.packages.find]
+include = ["shardclip*"]

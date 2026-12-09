@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weightedstats"
+version = "0.1.0"
+description = "Streaming weighted statistics with mergeable, deduplicating chunk summaries"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "weightedstats contributors"}]
+keywords = ["streaming", "weighted", "statistics", "welford", "mergeable"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["weightedstats*"]

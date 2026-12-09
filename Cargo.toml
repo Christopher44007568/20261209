@@ -1,0 +1,11 @@
+[package]
+name = "lpparse"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Streaming length-prefixed message parser (varint header, zero-copy fast path)"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

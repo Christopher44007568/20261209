@@ -1,0 +1,1 @@
+/home/hj/userfeedback2/uid5-0024/target/release/examples/micro: /home/hj/userfeedback2/uid5-0024/examples/micro.rs /home/hj/userfeedback2/uid5-0024/src/lib.rs /home/hj/userfeedback2/uid5-0024/src/varint.rs

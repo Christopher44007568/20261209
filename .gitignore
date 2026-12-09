@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+cmake-build/
+src/*.so
+src/*.o
+*.o
+*.so
+*.dylib
+*.dll
+build_asan/
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+# Bench outputs
+bench/*.json

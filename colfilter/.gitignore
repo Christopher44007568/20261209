@@ -1,0 +1,4 @@
+/target
+python/colfilter.so
+__pycache__/
+*.colf

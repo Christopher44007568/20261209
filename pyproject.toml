@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stable-string-dictionary"
+version = "1.0.0"
+description = "High-throughput persistent string-to-stable-ID dictionary for Python token batches"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "StringDictionary contributors" }]
+keywords = ["tokenizer", "dictionary", "stable-id", "nlp", "ctypes", "performance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[tool.setuptools]
+packages = ["stringdict"]
+
+[tool.setuptools.package-data]
+stringdict = ["native/*.c", "libstringdict.so"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
